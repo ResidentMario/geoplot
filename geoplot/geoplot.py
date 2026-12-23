@@ -1432,7 +1432,7 @@ def sankey(
                     )
             path_geoms = self.df.geometry.map(parse_geom)
 
-            linestyle = kwargs.pop('linestyle', None)
+            linestyle = self.kwargs.pop('linestyle', None)
             if linestyle is None:
                 linestyle = '-'
 
